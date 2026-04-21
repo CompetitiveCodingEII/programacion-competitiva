@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Portada de programación competitiva">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" x2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="320" fill="url(#bg)" rx="24"/>
+  <circle cx="865" cy="72" r="56" fill="#38bdf8" opacity="0.22"/>
+  <circle cx="770" cy="240" r="74" fill="#a78bfa" opacity="0.18"/>
+  <rect x="60" y="56" width="420" height="208" rx="18" fill="#020617" opacity="0.40"/>
+  <text x="92" y="118" fill="#e2e8f0" font-size="34" font-family="Arial, Helvetica, sans-serif" font-weight="700">Programación competitiva</text>
+  <text x="92" y="158" fill="#cbd5e1" font-size="20" font-family="Arial, Helvetica, sans-serif">Piensa algoritmos. Resuelve problemas. Mejora</text>
+  <text x="92" y="186" fill="#cbd5e1" font-size="20" font-family="Arial, Helvetica, sans-serif">tu lógica. Aprende con retos reales.</text>
+  <rect x="92" y="208" width="150" height="34" rx="17" fill="#22c55e"/>
+  <text x="115" y="230" fill="#052e16" font-size="16" font-family="Arial, Helvetica, sans-serif" font-weight="700">Empieza hoy</text>
+  <g transform="translate(600 58)">
+    <rect x="0" y="0" width="250" height="170" rx="18" fill="url(#panel)" stroke="#60a5fa" stroke-opacity="0.25"/>
+    <text x="26" y="42" fill="#93c5fd" font-size="16" font-family="Consolas, monospace">problem.cpp</text>
+    <text x="26" y="76" fill="#e2e8f0" font-size="17" font-family="Consolas, monospace">while (learn) {</text>
+    <text x="52" y="104" fill="#c4b5fd" font-size="17" font-family="Consolas, monospace">solve(problem);</text>
+    <text x="52" y="132" fill="#86efac" font-size="17" font-family="Consolas, monospace">improve();</text>
+    <text x="26" y="160" fill="#e2e8f0" font-size="17" font-family="Consolas, monospace">}</text>
+  </g>
+  <g transform="translate(768 138)">
+    <rect x="0" y="0" width="140" height="102" rx="18" fill="#111827" stroke="#c4b5fd" stroke-opacity="0.24"/>
+    <text x="24" y="38" fill="#e9d5ff" font-size="18" font-family="Arial, Helvetica, sans-serif" font-weight="700">Retos</text>
+    <text x="24" y="64" fill="#cbd5e1" font-size="15" font-family="Arial, Helvetica, sans-serif">algoritmos</text>
+    <text x="24" y="84" fill="#cbd5e1" font-size="15" font-family="Arial, Helvetica, sans-serif">concursos</text>
+  </g>
+</svg>
