@@ -1,0 +1,50 @@
+site_name: Programación Competitiva
+site_url: https://TU-USUARIO.github.io/programacion-competitiva/
+site_description: Espacio para descubrir la programación competitiva y dar los primeros pasos.
+site_author: María Dolores Afonso Suárez
+
+repo_url: https://github.com/TU-USUARIO/programacion-competitiva
+repo_name: TU-USUARIO/programacion-competitiva
+
+copyright: >-
+  © 2026 María Dolores Afonso Suárez. Este material se distribuye bajo licencia
+  Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+
+theme:
+  name: material
+  language: es
+  features:
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+
+nav:
+  - Inicio: index.md
+  - Descubre la programación competitiva:
+      - ¿Qué es?: que-es.md
+      - ¿Por qué participar?: por-que-participar.md
+      - Cómo empezar: como-empezar.md
+  - Practica:
+      - Problemas y retos: problemas-y-retos.md
+      - Recursos: recursos.md
+  - Explora:
+      - Competiciones e iniciativas: competiciones-e-iniciativas.md
+      - Únete: unete.md
